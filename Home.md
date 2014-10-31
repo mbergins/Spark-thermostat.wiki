@@ -7,3 +7,4 @@ Welcome to the Spark-thermostat wiki!
 2. change plot names
 3. remove variable returns from spark core
 4. fix bug when temp is below target for long time
+5. build startup page
